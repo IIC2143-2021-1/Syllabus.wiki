@@ -1,0 +1,3 @@
+[Heroku](https://www.heroku.com) es un [PaaS](https://en.wikipedia.org/wiki/Platform_as_a_service) de computación en la Nube que soporta distintos lenguajes de programación, originalmente pensado solamente para ruby (más adelante se agregaron más lenguajes soportados).
+
+Utilizaremos Heroku para hacer _deploys_ de las aplicaciones en un ambiente de producción debido a la velocidad y facilidad con la que se puede levantar una aplicación web en comparación a un servicio [EC2](https://aws.amazon.com/ec2/), por ejemplo. Pueden aprender a configurar Rails para hacer sus _deploys_ en Heroku [en este enlace](https://devcenter.heroku.com/articles/getting-started-with-rails5).
